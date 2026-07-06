@@ -1,4 +1,7 @@
 jupyter
+ipywidgets
+ipympl
+anywidget
 numpy
 pandas
 matplotlib
